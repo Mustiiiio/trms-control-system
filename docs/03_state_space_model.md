@@ -36,3 +36,8 @@ D = zeros(2,2)
 ![Paper's system identification figure](../results/figures/system_identification_figure.png)
 
 *Paper Figure 2 is captioned “System Identification Result,” although Section III.C says direct identification on this rig was not possible. Treat this as a figure from the manuscript, not proof of newly collected identification data.*
+
+## Recovered modelling scripts
+
+The archived MATLAB scripts contain separate 2-state pitch and 3-state yaw models, not the 7-state manuscript model. See [source review](10_source_review_notes.md).
+

@@ -27,3 +27,8 @@ $$K=[-1.777,\ 1.000,\ 1.018,\ 0.219,\ 1.323,\ 0.703,\ 6.427].$$
 ![LQR physical response](../results/figures/lqr_hardware_response.png)
 
 The physical LQR response was much faster but oscillatory, with high overshoot and no reported settling within the observation window. The manuscript proposes unmodeled actuator and aerodynamic effects as possible explanations; those causes were not individually isolated experimentally.
+
+## Recovered LQR prototype
+
+The SLX-format model includes a gain block named K, but no K value or complete state-vector realization is supplied. The printed dimensional inconsistency remains unresolved. Two separately supplied records contain scalar gain diagnostics, not a full K initialization. See [source review](10_source_review_notes.md) and [recovered records](12_recovered_records.md).
+

@@ -1,10 +1,10 @@
-# Start here — GitHub publication checklist
+# Start here
 
-1. Create a GitHub repository named `TRMS-PID-LQR-Control`.
-2. Upload the **contents** of this directory to the repository root (not the enclosing folder).
-3. Open `README.md` and confirm all relative links and eight figure previews load.
-4. Read `docs/10_source_review_notes.md` before claiming the models are executable.
-5. Discuss redistribution and licensing with all paper coauthors before making the repository public. Figure 1 is credited to an external source in the manuscript; check reuse permissions.
-6. Add verified MATLAB/Simulink files, firmware, and raw data later. No executable source is included in this release.
+1. Read [README](README.md) and [source review](docs/10_source_review_notes.md).
+2. Review the [reproduction guide](docs/09_reproduction_guide.md) for dependencies and verification limits.
+3. Inspect original files without executing hardware scripts or models.
+4. Keep the existing paper, results figures and documentation. Confirm redistribution permissions from coauthors and check third-party figures before public release.
+5. Review the recovered records and laboratory video in [evidence notes](docs/12_recovered_records.md). Full raw measurements, LQR setup and PWM test model are unavailable; do not claim full reproducibility.
 
-**Source:** `paper/TRMS_Final_Paper_Senturk_Acar_Deri.pdf` (6 pages). All numerical performance tables in this repository are from the paper.
+This is a source-recovery update, not a validated hardware release.
+

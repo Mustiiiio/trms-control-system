@@ -30,4 +30,5 @@ These are **the gains printed in Table II**. The manuscript does not separately 
 ![PID simulation response](../results/figures/pid_simulation_step.png)
 ![PID physical response](../results/figures/pid_hardware_response.png)
 
-The physical response exhibited prolonged oscillation relative to the simulation, although it reached the paper's reported settling criterion. No raw time series or executable PID implementation was supplied with the PDF.
+The physical response exhibited prolonged oscillation relative to the simulation, although it reached the paper's reported settling criterion. No raw time series was supplied. Recovered Simulink source contains an active PID block with the reported gain set; no execution has verified its association with this specific experiment. See [source review](10_source_review_notes.md).
+
